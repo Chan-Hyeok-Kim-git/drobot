@@ -42,7 +42,7 @@
 
 #3 -> 11 : Board Marker Grasp
 
-* Input -> DI : 01, Output -> RG2-0 Width 20 mm, 20 N, DO : 11
+* Input -> DI : 01, Output -> RG2-0 Width 25 mm, 20 N, DO : 11
 
 
 
